@@ -3,7 +3,7 @@
 
 package:
   name: r-missranger
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 35dab1b9a0bb9135efb86377e4ad909fb1f6a7aac4da289576983f7eeb8e685a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
